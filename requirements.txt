@@ -1,0 +1,13 @@
+# Core dependencies for Isihloko Songs (training, notebook, and Gradio demo)
+ipykernel
+torch
+transformers>=4.46
+datasets
+accelerate
+scikit-learn
+matplotlib
+pandas
+numpy
+huggingface_hub
+sentencepiece
+gradio

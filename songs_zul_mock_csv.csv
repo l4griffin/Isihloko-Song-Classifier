@@ -1,0 +1,242 @@
+song_id,title,artist,year,source,licence_status,lyrics,label,fit,lyrics_origin
+S001,Izwi Lokulila Kwezwe,Amazwi Esizwe Choral Ensemble,Traditional,Synthetic Oral Archive — SynthLyric Corpus v1 (https://synthlyrics.example.org/zul/s001),public domain,"Senzeni na?
+Sono sethu, ubumnyama?
+Sono sethu yinyaniso?
+
+Sibulawayo
+Mayibuye iAfrika",politics,3,
+S002,Umthetho Wokulingana,Bheki Ndlovu & Abavikeli,1981,Synthetic Lyric Dataset — MockTune Archive (https://mocktune.example.net/zul/s002),research use only,"Sibuthene ndawonye, sonke sinamalungelo alinganayo\nUmthetho kufanele usivikele sonke\nIzwi lomuntu wonke liyabalulekile\nSakha izwe elinobulungisa nenkululeko",politics,3,"synthetic (original, not the real lyrics)"
+S003,Izibani Zokukhumbula,Sipho Mthembu & Umsindo Wezwe,1987,Synthetic Lyric Dataset — FictiSound Dataset (https://fictisound.example.com/zul/s003),research use only,"Sikhumbula abaholi abavalelwa ejele ngenxa yethu\nBabenesibindi nethemba elingapheli\nNamuhla sikhuluma ngenkululeko esiyitholile\nSiyabazi, siyabakhumbula, siyabonga",politics,3,"synthetic (original, not the real lyrics)"
+S004,Ukubuyisa Isithunzi,Dumisani Khumalo,1956,Synthetic Lyric Dataset — AfroSynth Repository (https://afrosynth.example.org/zul/s004),research use only,Abantu basuswa ngenkani emakhaya abo\nBashiya umhlaba abawuthandayo\nNamuhla sifuna ukubuyisa isithunzi nobulungisa\nUkuze ikhaya libe yilungelo lomuntu wonke,politics,3,"synthetic (original, not the real lyrics)"
+S005,Hamba Ngesitimela Ezintabeni,Abahlabeleli Bezintaba,Traditional,Synthetic Oral Archive — SynthLyric Corpus v1 (https://synthlyrics.example.org/zul/s005),public domain,"Shosholoza
+Kulezo ntaba
+Stimela siphume South Africa
+
+Wen' uyabaleka
+Kulezo ntaba
+Stimela siphume South Africa",travel,3,
+S006,Uhambo Lwasekuseni,Thulani Zungu Quartet,1974,Synthetic Lyric Dataset — MockTune Archive (https://mocktune.example.net/zul/s006),research use only,Isitimela sishiya isiteshi ekuseni\nSiqhamuka eGoli siya eThekwini\nAbagibeli babuka ngefasitela\nBebona izintaba nemifula,travel,3,"synthetic (original, not the real lyrics)"
+S007,Izinkanyezi Eziya Ekhaya,Imvelo Voices Collective,1986,Synthetic Lyric Dataset — FictiSound Dataset (https://fictisound.example.com/zul/s007),research use only,Ngiyahamba nginesikhwama esisodwa\nAngazi ukuthi ngizofika nini\nIzinkanyezi ziyangikhombisa indlela\nEkugcineni ngizofika ekhaya,travel,2,"synthetic (original, not the real lyrics)"
+S008,Amasondo Asebusuku,Vusi Dlamini & The Stage Choir,1987,Synthetic Lyric Dataset — AfroSynth Repository (https://afrosynth.example.org/zul/s008),research use only,Ngikhwela isitimela sasebusuku\nAmasondo asho ingoma yawo\nNgiya emadolobheni ngifuna umsebenzi\nNgithembele ukubuya ngenhlanhla,travel,3,"synthetic (original, not the real lyrics)"
+S009,Hlanganani Enkundleni!,Umsindo Wezinkundla Chant,Traditional,Synthetic Oral Archive — SynthLyric Corpus v1 (https://synthlyrics.example.org/zul/s009),public domain,"Hlanganani madoda, sidlale ngamandla\nIbhola ligingqika enkundleni\nAbalandeli bayasikhuthaza\nSiphelele ngokunqoba",sports,2,"synthetic (original, not the real lyrics)"
+S010,Amandla Kabhubesi,Mandla Sithole & Amabhubesi,1939,Synthetic Lyric Dataset — MockTune Archive (https://mocktune.example.net/zul/s010),research use only,Sigijima sonke emdlalweni\nAmandla ethu angamandla kabhubesi\nSidlala ngesibindi nangenhlonipho\nSiyawina namuhla,sports,1,"synthetic (original, not the real lyrics)"
+S011,Ukudlala Ngobunye,Abalandeli Bendawo Chant,Traditional,Synthetic Oral Archive — FictiSound Dataset (https://fictisound.example.com/zul/s011),public domain,Iqembu lethu liyigugu lethu\nSilikhuthaza ngezwi elikhulu\nNoma silahlekelwa siyaqhubeka\nUkudlala ngobunye kuyasiphumelelisa,sports,2,"synthetic (original, not the real lyrics)"
+S012,Ibhidi Yezizwe Zonke,DJ Vukani ft. Zinhle Mokoena,2019,Synthetic Lyric Dataset — AfroSynth Repository (https://afrosynth.example.org/zul/s012),research use only,Masidansa sonke ngenjabulo\nIbhidi ithatha izinhliziyo zethu\nUmculo uhlanganisa izizwe zonke\nSibonga ngomculo namuhla,entertainment,2,"synthetic (original, not the real lyrics)"
+S013,Isiteji Siyangibiza,Nandi Mkhize,1997,Synthetic Lyric Dataset — SynthLyric Corpus v1 (https://synthlyrics.example.org/zul/s013),research use only,"Vula indlela, ngifuna ukudlula\nIsiteji silungile, umculo uyangibiza\nAbalandeli bangilindele phambi kwesango\nNamuhla ngizodlala ngamandla",entertainment,3,"synthetic (original, not the real lyrics)"
+S014,Umlilo Wesiteji,Kabelo Maseko,2000,Synthetic Lyric Dataset — MockTune Archive (https://mocktune.example.net/zul/s014),research use only,"Umculi ugibela esiteji ngaphambi kwamabili\nIzibani zikhanya, isixuku siyamemeza\nAmagama akhe asebenza njengomlilo\nKonke kuya ngomculo namandla",entertainment,3,"synthetic (original, not the real lyrics)"
+S015,Izinyawo Ezilula,Lindiwe Gumede ft. Mpho Cele,2016,Synthetic Lyric Dataset — FictiSound Dataset (https://fictisound.example.com/zul/s015),research use only,"Ngidansa ngezinyawo ezilula\nUmculo uyaphakama, izandla zigijima\nSingabadansi sibambene njengomndeni\nKuzokuhlwa sisadansa",entertainment,3,"synthetic (original, not the real lyrics)"
+S016,Izakhiwo ZaseGoli,Abafana BaseGoli,Unknown,Synthetic Lyric Dataset — AfroSynth Repository (https://afrosynth.example.org/zul/s016),research use only,EGoli kunezakhiwo eziphakeme njengezintaba\nImigwaqo igcwele abantu nezimoto\nUmlando wedolobha uhlobene nezimayini\nSithanda lo muzi osebenzayo,geography,3,"synthetic (original, not the real lyrics)"
+S017,Umfula Ogelezayo,Bongani Ngcobo & Izintaba,Unknown,Synthetic Lyric Dataset — SynthLyric Corpus v1 (https://synthlyrics.example.org/zul/s017),research use only,UThukela ugeleza usuka ezintabeni uye elwandle\nAmanzi awo ondla amasimu nemizi\nEduze komfula kukhula utshani obuluhlaza\nSiyawuhlonipha lo mfula omkhulu,geography,3,"synthetic (original, not the real lyrics)"
+S018,Inkungu Emagqumeni,Isibani Esikhanyayo,Unknown,Synthetic Lyric Dataset — MockTune Archive (https://mocktune.example.net/zul/s018),research use only,ENongoma kunamagquma namathafa\nAbantu bahlala ngokuzola ezindaweni zabo\nEkuseni inkungu ihlala emagqumeni\nSiyalikhumbula izwe lethu,geography,3,"synthetic (original, not the real lyrics)"
+S019,Amagagasi Echwebeni,Durban Bay Crew,Unknown,Synthetic Lyric Dataset — FictiSound Dataset (https://fictisound.example.com/zul/s019),research use only,Ulwandle luyabhonga eThekwini\nIlanga lishisa ogwini olubanzi\nIzikebhe zihamba ngaphakathi kwechweba\nAbantu bethu bamukela izihambi,geography,3,"synthetic (original, not the real lyrics)"
+S020,Ithemba Emtholampilo,Abahlabeleli Bempilo,Unknown,Synthetic Lyric Dataset — AfroSynth Repository (https://afrosynth.example.org/zul/s020),research use only,Ukugula kuyasidina kodwa asilahli themba\nEduze kunomtholampilo wethu\nHamba uyohlolisa impilo yakho\nUzovikelwa uma uthola usizo ekuqaleni,health,2,"synthetic (original, not the real lyrics)"
+S021,Ukwelashwa Kunika Ithemba,Sibusiso Shabalala,Unknown,Synthetic Lyric Dataset — SynthLyric Corpus v1 (https://synthlyrics.example.org/zul/s021),research use only,Ingculazi isinikeza isifundo esikhulu\nHlola impilo yakho njalo emtholampilo\nNakekela abagulayo ngothando\nUkwelashwa kunika ithemba,health,3,"synthetic (original, not the real lyrics)"
+S022,Umthandazo Wokuthula Nezwe,Ikhwaya YaseNtabeni,1897,Synthetic Oral Archive — MockTune Archive (https://mocktune.example.net/zul/s022),public domain,"Nkosi sikelel' iAfrika
+Maluphakanyisw' uphondo lwayo
+Yizwa imithandazo yethu
+Nkosi sikelela, thina lusapho lwayo
+
+Woza Moya, sikelela Nkosi sikelela
+Woza Moya, Oyingcwele
+Nkosi sikelela, thina lusapho lwayo",health,1,
+S023,Izwi Elikude Ocingweni,Abafowethu Besigqi,Unknown,Synthetic Lyric Dataset — FictiSound Dataset (https://fictisound.example.com/zul/s023),research use only,Ucingo lwenza umhlaba ube mncane\nNgizwa izwi likamama noma ekude\nIzinombolo zethu zigcinwe kahle\nUbuchwepheshe busondeza abantu,science/technology,3,"synthetic (original, not the real lyrics)"
+S024,Isikrini Esikhulu,Lwazi Ntuli,Unknown,Synthetic Lyric Dataset — AfroSynth Repository (https://afrosynth.example.org/zul/s024),research use only,I-iPhone entsha inekhamera nesikrini esikhulu\nNgithatha izithombe zonke izikhathi\nNgithuthukisa izinhlelo zami ngokushesha\nUbuchwepheshe buyangamangaza,science/technology,3,"synthetic (original, not the real lyrics)"
+S025,Umyalezo Womndeni,Nqobile Mbatha,Unknown,Synthetic Lyric Dataset — SynthLyric Corpus v1 (https://synthlyrics.example.org/zul/s025),research use only,Ngithumela umyalezo kuWhatsApp\nUmama ubuyisa ngophawu lwenhliziyo\nSixoxa emaqenjini omndeni\nIngxoxo ayiphelelwa,science/technology,3,"synthetic (original, not the real lyrics)"
+S026,Ukukhala Kwezwe Lethu,Izwi Lomhlaba Traditional Choir,Traditional,Synthetic Oral Archive — MockTune Archive (https://mocktune.example.net/zul/s026),public domain,"Thina sizwe, thina sizwe esintsundu
+Sikhalela izwe lethu
+Elathathwa ngabamhlophe
+Mabayeke umhlaba wethu
+
+Abantwana be-Afrika
+Bakhalela i-Afrika
+Elathathwa ngabamhlophe
+Mabayeke umhlaba wethu",politics,3,
+S027,Siphakamisa Izwi Lethu,Abaholi Bentsha Movement Choir,Traditional,Synthetic Oral Archive — FictiSound Dataset (https://fictisound.example.com/zul/s027),public domain,Siphakamisa izwi lethu ngokuthula nangesibindi\nSifuna imisebenzi nemfundo ngokulinganayo\nAbaholi mabalalele izikhalo zabantu\nSihlanganisene ukuze sibe nokuphila okungcono,politics,3,"synthetic (original, not the real lyrics)"
+S028,Umlando Wokuzabalaza,Izinsika Zesizwe Ensemble,Traditional,Synthetic Oral Archive — AfroSynth Repository (https://afrosynth.example.org/zul/s028),public domain,Thina sizwe sinomlando omude wokuzabalaza\nSilwela ubuntu nenkululeko yabo bonke\nAbaholi bethu basifundisa ukuzithemba\nSihlonipha amalungelo omuntu wonke,politics,3,"synthetic (original, not the real lyrics)"
+S029,Amathemba Angashoni,Amazwi Okusa Traditional,Traditional,Synthetic Oral Archive — SynthLyric Corpus v1 (https://synthlyrics.example.org/zul/s029),public domain,Amalanga ayashona kodwa umzabalazo uyaqhubeka\nSinomsebenzi wokwakha izwe elinokulingana\nMasingavumeli amathemba ethu ashone\nIzizukulwane ezizayo zizosibonga,politics,2,"synthetic (original, not the real lyrics)"
+S030,Ibhasi Eliya Ekhaya,Abahambi Basekuseni,Unknown,Synthetic Lyric Dataset — MockTune Archive (https://mocktune.example.net/zul/s030),research use only,Ngiyagoduka ngoba ngimkhumbule umama\nIbhasi lizele abantu nezimpahla\nIndlela inde kodwa inhliziyo ilula\nNgiyabona ikhaya selisondele,travel,3,"synthetic (original, not the real lyrics)"
+S031,Isinyathelo Sokuqala,Mthokozisi Zwane,Unknown,Synthetic Lyric Dataset — FictiSound Dataset (https://fictisound.example.com/zul/s031),research use only,Uhambo lwami lwaqala ngesinyathelo esisodwa\nNgidlule ezindaweni engangizazi\nNgihlangane nabantu abasha\nNgifunde ukuthi umhlaba mkhulu,travel,3,"synthetic (original, not the real lyrics)"
+S032,Itekisi Eliya Emadolobheni,Nokuthula & Izihambi Zasekuseni,Unknown,Synthetic Lyric Dataset — AfroSynth Repository (https://afrosynth.example.org/zul/s032),research use only,Siyaya eGoli ngethemba lemisebenzi\nSikhwele itekisi eligcwele\nSidlula emadolobheni nasemaphandleni\nSifika sikhathele kodwa sinethemba,travel,3,"synthetic (original, not the real lyrics)"
+S033,Unyawo Olungakhathali,Amadoda Ezintaba Choir,Unknown,Synthetic Lyric Dataset — SynthLyric Corpus v1 (https://synthlyrics.example.org/zul/s033),research use only,"Ngihamba indlela ende, ngiyabuyela ekhaya
+Ilanga liyashona emaphandleni
+Unyawo lwami alukhathali
+Indlela ingiholela ekhaya",travel,2,"synthetic (original, not the real lyrics)"
+S034,Igoli Lokuqala,Kwaito Pulse,1998,Synthetic Lyric Dataset — MockTune Archive (https://mocktune.example.net/zul/s034),research use only,"Ibhola liyagxuma enkundleni
+Abalandeli bayaklabalala
+Igoli lokuqala selifikile
+Sonke siyajabula namhlanje",sports,3,"synthetic (original, not the real lyrics)"
+S035,Sihlabele Enkundleni,Isigqi Sabalandeli Chant,Traditional,Synthetic Oral Archive — FictiSound Dataset (https://fictisound.example.com/zul/s035),public domain,"Sizongena enkundleni sihlabele
+Amaqembu azobona amandla ethu
+Sidlala ngenhliziyo eyodwa
+Siyawina namuhla",sports,3,"synthetic (original, not the real lyrics)"
+S036,Sikhuphuka Kanyekanye,Amabutho Enkundla Chant,Traditional,Synthetic Oral Archive — AfroSynth Repository (https://afrosynth.example.org/zul/s036),public domain,"Hlanganani bafana, sibambe isigijimi
+Umdlalo uyaqala, umoya uyashisa
+Sikhuphuka kanyekanye
+Kuze kuphele isikhathi",sports,3,"synthetic (original, not the real lyrics)"
+S037,Dansa Nami Kule Ntambama,Siyabonga Majozi,2005,Synthetic Lyric Dataset — SynthLyric Corpus v1 (https://synthlyrics.example.org/zul/s037),research use only,"Dansa nami kule ntambama
+Umculo uvuthiwe, abangani bahlala
+Sishayisa izandla, siyadlala
+Ubusuku buyaqhubeka",entertainment,3,"synthetic (original, not the real lyrics)"
+S038,Uthando Olungacishi,DJ Thando ft. Ayanda & Sbu,2019,Synthetic Lyric Dataset — MockTune Archive (https://mocktune.example.net/zul/s038),research use only,"Kukhona umlilo enhliziyweni yami
+Awunakucisha ngamanzi
+Uthando lwakho luyangishisa
+Ngiyabonga ngalolu thando",entertainment,3,"synthetic (original, not the real lyrics)"
+S039,Woza Silandele UMgqibelo,Gqom Syndicate ft. Tshepo & Zama,2017,Synthetic Lyric Dataset — FictiSound Dataset (https://fictisound.example.com/zul/s039),research use only,"Kukhona omunye ofuna ukudansa
+Woza silandele uMgqibelo
+Ibhidi iyashaya, sizizwa sikhululekile
+Masidlale kuze kuse",entertainment,3,"synthetic (original, not the real lyrics)"
+S040,Uhlelo Lwangempelasonto,Mlungisi Kunene ft. Khethiwe & Bonga,2023,Synthetic Lyric Dataset — AfroSynth Repository (https://afrosynth.example.org/zul/s040),research use only,"Nginohlelo lwesonto elilandelayo
+Ngizohlangana nabangani ngoMgqibelo
+Sizophuma emsebenzini
+Sizijabulise sidansa",entertainment,3,"synthetic (original, not the real lyrics)"
+S041,Amathafa Aluhlaza,Jabulani & Izintaba Zezwe,Unknown,Synthetic Lyric Dataset — SynthLyric Corpus v1 (https://synthlyrics.example.org/zul/s041),research use only,"KwaZulu izwe elihle lamaqhawe
+Izintaba ziphakeme, imifula iyagobhoza
+Amathafa aluhlaza ngaphansi kwenyanga
+Sithanda ikhaya lethu",geography,3,"synthetic (original, not the real lyrics)"
+S042,Ekuseni Elokishini,Umsindo Waselokishini,Unknown,Synthetic Lyric Dataset — MockTune Archive (https://mocktune.example.net/zul/s042),research use only,"EMlazi amakhaya amaningi
+Abantu bahlala ndawonye
+Ekuseni kuvuswa umsindo wabantwana
+Sithanda ilokishi yethu",geography,3,"synthetic (original, not the real lyrics)"
+S043,Izibani Zasebusuku,Abafana BaseSoweto,Unknown,Synthetic Lyric Dataset — FictiSound Dataset (https://fictisound.example.com/zul/s043),research use only,"ESoweto izinsuku ziyashisa
+Izitimela ziletha abasebenzi
+Ebusuku izibani ziyakhanya
+Ilokishi ayilali",geography,3,"synthetic (original, not the real lyrics)"
+S044,Izindaba Zasendulo,Izintombi Zomlando Ensemble,Traditional,Synthetic Oral Archive — AfroSynth Repository (https://afrosynth.example.org/zul/s044),public domain,"Ulundi lisendulo, linomlando omude
+Amathafa alo ayabukeka
+Abantu bayalikhumbula
+Izindaba zalo ziphila",geography,3,"synthetic (original, not the real lyrics)"
+S045,Impilo Ngumcebo,Abahlabeleli Bokuphila,Unknown,Synthetic Lyric Dataset — SynthLyric Corpus v1 (https://synthlyrics.example.org/zul/s045),research use only,"Impilo ngumcebo omkhulu
+Phuza amanzi, udle kahle
+Hamba ngezinyawo nsuku zonke
+Umzimba ube namandla",health,2,"synthetic (original, not the real lyrics)"
+S046,Usuku Nosuku Siyaqhubeka,Zwelithini Nxumalo,Unknown,Synthetic Lyric Dataset — MockTune Archive (https://mocktune.example.net/zul/s046),research use only,"Impilo inzima kodwa asilahli themba
+Sisebenza ngokuzimisela
+Usuku nosuku siyaqhubeka
+Ikusasa lizoba ngcono",health,2,"synthetic (original, not the real lyrics)"
+S047,Ilanga Selivukile,Nkosinathi Vilakazi,Unknown,Synthetic Lyric Dataset — FictiSound Dataset (https://fictisound.example.com/zul/s047),research use only,"Vuka, ilanga selivukile
+Sukuma, uqale usuku lwakho
+Zinakekele, uzithande
+Umzimba wakho ubalulekile",health,2,"synthetic (original, not the real lyrics)"
+S048,Ake Sibonane Ngamehlo,Sfiso Buthelezi,Unknown,Synthetic Lyric Dataset — AfroSynth Repository (https://afrosynth.example.org/zul/s048),research use only,"Ngifunda izindaba kocingo lwami
+Abangani bethu bathumela izithombe
+Uma ubuka kakhulu, ukhohlwa ukukhuluma
+Ake sibonane ngamehlo",science/technology,3,"synthetic (original, not the real lyrics)"
+S049,Ibhethri Liyaphela,Sandile Hlongwane,Unknown,Synthetic Lyric Dataset — SynthLyric Corpus v1 (https://synthlyrics.example.org/zul/s049),research use only,"Ucingo lwami lugcwele izinombolo
+Ngibiza umama ngempelasonto
+Ibhethri liyaphela masinyane
+Ngiyalishaja futhi",science/technology,3,"synthetic (original, not the real lyrics)"
+S050,Ukuxhumana Kuyasiqinisa,Inkunzi Emnyama,Unknown,Synthetic Lyric Dataset — MockTune Archive (https://mocktune.example.net/zul/s050),research use only,"Ucingo lukhala ngesikhathi esingalungile
+Ngiphendula ngenhlonipho
+Ukuxhumana kuyasiqinisa
+Kodwa sibeka phansi ngesikhathi sokudla",science/technology,3,"synthetic (original, not the real lyrics)"
+S051,Sihamba Ndawonye,Amazwi Obunye Choir,Traditional,Synthetic Oral Archive — FictiSound Dataset (https://fictisound.example.com/zul/s051),public domain,"Siyaya ePitoli sicela ukulalelwa
+Sikhuluma ngobunye nokulingana
+Amazwi ethu abalulekile
+Sihamba ndawonye",politics,3,"synthetic (original, not the real lyrics)"
+S052,Umlando Uyisiphiwo,Amadoda Emlandweni Singers,Traditional,Synthetic Oral Archive — AfroSynth Repository (https://afrosynth.example.org/zul/s052),public domain,"Igama likaShaka liphila emlandweni
+Abantu bakhumbula izindaba zakudala
+Sifunda emandulo ukuze siqonde namuhla
+Umlando uyisiphiwo sethu",politics,2,"synthetic (original, not the real lyrics)"
+S053,Sakha Ikusasa Ngokuthula,Isizwe Esisha Ensemble,Traditional,Synthetic Oral Archive — SynthLyric Corpus v1 (https://synthlyrics.example.org/zul/s053),public domain,"Izwe lethu limahle, silinakekele
+Umuntu wonke ufanele ahlonishwe
+Sakha ikusasa ndawonye
+Ngokuthula nenhlonipho",politics,3,"synthetic (original, not the real lyrics)"
+S054,Ngenhliziyo Eqinile,Thokozani Mngomezulu Theater Cast,1987,Synthetic Lyric Dataset — MockTune Archive (https://mocktune.example.net/zul/s054),research use only,"Qina, ungapheli amandla
+Ngenhliziyo eqinile uzophumelela
+Sisondelene, siqina sonke
+Ukuzimisela kuyanqoba",politics,2,"synthetic (original, not the real lyrics)"
+S055,Isidlo Sakusihlwa Ekhaya,Lindokuhle Khanyile,Unknown,Synthetic Lyric Dataset — FictiSound Dataset (https://fictisound.example.com/zul/s055),research use only,"Ekhaya kuhle, kukhona umama
+Ngibuya ngivela emadolobheni
+Ngikhumbula isidlo sakusihlwa
+Ekhaya ngiyaphumula",travel,2,"synthetic (original, not the real lyrics)"
+S056,Izicelo Zikamama,Abahambi Bendawo,Unknown,Synthetic Lyric Dataset — AfroSynth Repository (https://afrosynth.example.org/zul/s056),research use only,"Ngiyahamba kusasa
+Ngithwele isikhwama nezicelo zikamama
+Ngizobuya uma ilanga lishona
+Ngithembele endleleni",travel,3,"synthetic (original, not the real lyrics)"
+S057,Indlela Ayimdinwa,Izwi Lasekhaya Choir,Unknown,Synthetic Lyric Dataset — SynthLyric Corpus v1 (https://synthlyrics.example.org/zul/s057),research use only,"Umhambi uthwele izinsuku ezinde
+Uhamba ngezwi lothando
+Noma ekude, ikhaya liyamkhumbula
+Indlela ayimdinwa",travel,3,"synthetic (original, not the real lyrics)"
+S058,Siyabuya Ngesikhathi Sokuvuna,Themba Mthembu,Unknown,Synthetic Lyric Dataset — MockTune Archive (https://mocktune.example.net/zul/s058),research use only,"EGoli kunemisebenzi nezibani
+Singabalambile sibuya ekhaya
+Uma sesanelisekile
+Siyabuya ngesikhathi sokuvuna",travel,3,"synthetic (original, not the real lyrics)"
+S059,Hlanganani Ngokuzithemba,Abalandeli Bebhola Chant,Traditional,Synthetic Oral Archive — FictiSound Dataset (https://fictisound.example.com/zul/s059),public domain,"Bafana, hlanganani ngokuzithemba
+Ibhola lethu liyabiza
+Umdlalo mkhulu, sidinga konke
+Singamaqhawe ethu",sports,3,"synthetic (original, not the real lyrics)"
+S060,Abalandeli Ezitebhisini,Isigqi Sezinkundla Chant,Traditional,Synthetic Oral Archive — AfroSynth Repository (https://afrosynth.example.org/zul/s060),public domain,"Iqembu linamandla namahlo avuliwe
+Abalandeli bagcwele izitebhisi
+Siyacula sidlala, siyabonga
+Ukuzimisela kwabadlali kuyasithokozisa",sports,3,"synthetic (original, not the real lyrics)"
+S061,Sivuka Ngenkani,Amadoda Okunqoba Chant,Traditional,Synthetic Oral Archive — SynthLyric Corpus v1 (https://synthlyrics.example.org/zul/s061),public domain,"Sivuka ngenkani nsuku zonke
+Ngokuzimisela konke kuyenzeka
+Siqhubeka singalali
+Kuze kube sekugcineni",sports,3,"synthetic (original, not the real lyrics)"
+S062,Injabulo Ayithengwa,Mzwandile ft. Khaya & Njabulo,2020,Synthetic Lyric Dataset — MockTune Archive (https://mocktune.example.net/zul/s062),research use only,"Imali eningi ayinakuthenga injabulo
+Ngisebenza ngomoya omnandi
+Kodwa ngihlala nabangani
+Uthando alupheli",entertainment,2,"synthetic (original, not the real lyrics)"
+S063,Izindaba Zogogo,"Tshepiso, Bheki & Siyanda",2022,Synthetic Lyric Dataset — FictiSound Dataset (https://fictisound.example.com/zul/s063),research use only,"Umlando wethu uhamba ngezizukulwane
+Ogogo bangixoxela izindaba
+Ngiqoqa amazwi abo
+Ngibaphathele ikusasa",entertainment,3,"synthetic (original, not the real lyrics)"
+S064,Ulwazi Olujulile,"DJ Naledi, Simphiwe & Thabo",2021,Synthetic Lyric Dataset — AfroSynth Repository (https://afrosynth.example.org/zul/s064),research use only,"Khuza, gogo, ngicela usizo lwakho
+Ngifuna ukwazi ngezinsuku zakudala
+Wena unolwazi olujulile
+Ngizolalela kuze kuse",entertainment,3,"synthetic (original, not the real lyrics)"
+S065,Vula Indawo Yokudansa,Mpho Beats & Lungelo,2023,Synthetic Lyric Dataset — SynthLyric Corpus v1 (https://synthlyrics.example.org/zul/s065),research use only,"Vula indawo yokudansa
+Umculo uyashisa, abantu bayajabula
+Woza sitshale ukuthula
+Umsindo ukhula njengamanzi",entertainment,3,"synthetic (original, not the real lyrics)"
+S066,Ukuzola Komfula,Imifula Yezintaba Ensemble,Traditional,Synthetic Oral Archive — MockTune Archive (https://mocktune.example.net/zul/s066),public domain,"UMzimkhulu ugeleza ngokuthula
+Ngaphansi kwezintaba eziluhlaza
+Abantu bahlala eduze komfula
+Sithanda lokhu kuzola",geography,3,"synthetic (original, not the real lyrics)"
+S067,Imibala Yehlobo,Abahlabeleli Besifunda,Traditional,Synthetic Oral Archive — FictiSound Dataset (https://fictisound.example.com/zul/s067),public domain,"EMgungundlovu kunamaqhawe nesifunda
+Imigwaqo ihlobene nemibala yehlobo
+Abantu bahamba ngomoya omnandi
+Sihlonipha indawo yethu",geography,3,"synthetic (original, not the real lyrics)"
+S068,Izintaba Ezinamadwala,Velaphi Majola,Unknown,Synthetic Lyric Dataset — AfroSynth Repository (https://afrosynth.example.org/zul/s068),research use only,EMsinga kunezintaba ezinamadwala\nIzimvu nezinkomo zidla emathafeni\nAbantu bahlala ezindaweni ezikude\nImizi yakhona ihleli ngokuthula,geography,3,"synthetic (original, not the real lyrics)"
+S069,Inqaba Yezintaba Ezinde,Izintaba Ezimhlophe Choir,Traditional,Synthetic Oral Archive — SynthLyric Corpus v1 (https://synthlyrics.example.org/zul/s069),public domain,UKhahlamba uyinqaba yezintaba ezinde\nUkuphakama kwazo kusenza sizizwe sincane\nEbusika kuyaqhwa ezindaweni eziphezulu\nSibuka ubukhulu bazo ngokuzithoba,geography,3,"synthetic (original, not the real lyrics)"
+S070,Amandla Okuqhubeka,Amazwi Okupholisa Gospel,Traditional,Synthetic Oral Archive — MockTune Archive (https://mocktune.example.net/zul/s070),public domain,Pholisa izifo zomzimba nezomphefumulo\nNgicela amandla okuqhubeka\nNgiphuza amanzi ahlanzekile\nNgidla ukudla okunempilo nsuku zonke,health,2,"synthetic (original, not the real lyrics)"
+S071,Impilo Iqala Ngenhliziyo,Abafana Benhliziyo,Unknown,Synthetic Lyric Dataset — FictiSound Dataset (https://fictisound.example.com/zul/s071),research use only,Inhliziyo yami ishaya ngamandla\nNgiyayinakekela ngokuhamba nokuphumula\nNgihlolisa ingcindezi yegazi njalo\nImpilo enhle iqala ngenhliziyo,health,2,"synthetic (original, not the real lyrics)"
+S072,Sondelana Nomndeni,Ikhwaya Yokuphila,Unknown,Synthetic Lyric Dataset — AfroSynth Repository (https://afrosynth.example.org/zul/s072),research use only,"Ukuphila kuhle uma kunempilo\nSiyakhula ngokudla okuhlanzekile\nSiyalala sanele, siyaphumula\nSondelana nomndeni nabangani",health,3,"synthetic (original, not the real lyrics)"
+S073,Izithombe Ezikrinini,Umsindo Wesimanje,Unknown,Synthetic Lyric Dataset — SynthLyric Corpus v1 (https://synthlyrics.example.org/zul/s073),research use only,UMabonakude ubonisa izindaba nemidlalo\nSihlala ndawonye sibuka ngokuhlwa\nIzithombe zinyakaza ezikrinini\nUbuchwepheshe busifikisa kude,science/technology,3,"synthetic (original, not the real lyrics)"
+S074,Vikela Imininingwane Yakho,Ingqondo Entsha,Unknown,Synthetic Lyric Dataset — MockTune Archive (https://mocktune.example.net/zul/s074),research use only,"I-internet isixhumanisa nomhlaba wonke\nSifunda, sithenga, sixoxa ngokushesha\nKodwa kufanele sivikele imininingwane yethu\nSisebenzise ngokuhlakanipha",science/technology,3,"synthetic (original, not the real lyrics)"
+S075,Amavidiyo Amafushane,Isigqi Sesimanje,Unknown,Synthetic Lyric Dataset — FictiSound Dataset (https://fictisound.example.com/zul/s075),research use only,"Ngidansa phambi kwekhamera\nAmavidiyo amafushane ayasabalala\nAbalandeli bayanda, ama-like ayanda\nNgokuhlakanipha ngidansa ngokuhlonipha",science/technology,3,"synthetic (original, not the real lyrics)"
+S076,Izwi Lentsha Ezinqumweni,Intsha Yekusasa Choir,Traditional,Synthetic Oral Archive — AfroSynth Repository (https://afrosynth.example.org/zul/s076),public domain,Intsha yethu ifuna ukuzwakala ezinqumweni\nNgevoti lethu sikhetha abaholi abalungile\nAbadala nabancane sihlangene\nSakha ikusasa elingcono,politics,3,"synthetic (original, not the real lyrics)"
+S077,Umlando Oyisibonelo,Abakhumbuli Bezwe Ensemble,Traditional,Synthetic Oral Archive — SynthLyric Corpus v1 (https://synthlyrics.example.org/zul/s077),public domain,Siyabavalelisa abaholi abadlule\nSibonga ukuzidela kwabo ngenxa yezwe\nBashiya umlando oyisibonelo\nSizoqhubeka nomsebenzi wabo,politics,3,"synthetic (original, not the real lyrics)"
+S078,Umthwalo Wamalungelo,Izwi Lentando Ensemble,Traditional,Synthetic Oral Archive — MockTune Archive (https://mocktune.example.net/zul/s078),public domain,Inkululeko ayiyona into encane\nIza nomthwalo wokuvikela amalungelo ethu\nUkhetho olunobuqiniso luyisisekelo\nSonke sinesabelo ekwakhiweni kwezwe,politics,3,"synthetic (original, not the real lyrics)"
+S079,Isikhumbuzo Somlando,Amabutho Omlando Singers,Traditional,Synthetic Oral Archive — FictiSound Dataset (https://fictisound.example.com/zul/s079),public domain,Izinsuku zakudala zisikhumbuza amaqhawe\nIsandlwana siyisikhumbuzo somlando wethu\nSifunda emlandweni ukuze sakhe ukuthula\nNamuhla sihlonipha abakhokha ngokuphila kwabo,politics,3,"synthetic (original, not the real lyrics)"
+S080,Izipho Zomndeni Wonke,Ababuyeli Ekhaya Choir,Unknown,Synthetic Lyric Dataset — AfroSynth Repository (https://afrosynth.example.org/zul/s080),research use only,Siyagoduka ngemva konyaka omude\nSithwele izipho zomndeni wonke\nSidlula emabhulohweni nasemifuleni\nEkhaya sizohlangana nabazali,travel,3,"synthetic (original, not the real lyrics)"
+S081,Ibhande Lokuphepha,Izintombi Zomgwaqo,Unknown,Synthetic Lyric Dataset — SynthLyric Corpus v1 (https://synthlyrics.example.org/zul/s081),research use only,Imoto yami incane kodwa iyangithwala\nNgiqhuba ngokucophelela emigwaqweni\nNgigcwalisa uphethiloli ngaphambi kokuhamba\nNgibopha ibhande lokuphepha njalo,travel,3,"synthetic (original, not the real lyrics)"
+S082,Sicula Ngezwi Eliphansi,Abagibeli Basekuseni,Unknown,Synthetic Lyric Dataset — MockTune Archive (https://mocktune.example.net/zul/s082),research use only,Ibhasi lifika ngesikhathi ekuseni\nAbagibeli bagcwalisa izihlalo\nUmqhubi uhlonipha isikhathi\nSihamba sicula ngezwi eliphansi,travel,3,"synthetic (original, not the real lyrics)"
+S083,Amathafa Obuntwana,Sifiso Dube,Unknown,Synthetic Lyric Dataset — FictiSound Dataset (https://fictisound.example.com/zul/s083),research use only,Ngibuyela ekhaya ngemva kweminyaka eminingi\nNgidlula emathafeni engangidlala kuwo\nAbadala bazongamukela ngokubonga\nNgiyabonga ukuthi ngifikile,travel,3,"synthetic (original, not the real lyrics)"
+S084,Ibhola Lenyuka,Iqembu Lesizwe Chant,Traditional,Synthetic Oral Archive — AfroSynth Repository (https://afrosynth.example.org/zul/s084),public domain,"Sidlala ndawonye, sithanda iqembu lethu\nUmqeqeshi wethu uyasikhuthaza\nIbhola lenyuka, sigijima ngamandla\nKonke kudlalwa ngenhlonipho nangobuciko",sports,3,"synthetic (original, not the real lyrics)"
+S085,Sinamandla Amasha,Umsindo Wokubuya Chant,Traditional,Synthetic Oral Archive — SynthLyric Corpus v1 (https://synthlyrics.example.org/zul/s085),public domain,Siyabuya ngemuva kokulahlekelwa\nSibuyela enkundleni sinamandla amasha\nAbalandeli basamukela ngokuhlokoma\nNamuhla sizonqoba,sports,2,"synthetic (original, not the real lyrics)"
+S086,Phatha Ibhola Ngobuciko,Abadlali Bendawo Chant,Traditional,Synthetic Oral Archive — MockTune Archive (https://mocktune.example.net/zul/s086),public domain,"Phambili madoda, ningabuyeli emuva\nPhatha ibhola ngobuciko nangesineke\nSidlalela ukunqoba ndawonye\nUmdlalo uzophela sinegama elihle",sports,2,"synthetic (original, not the real lyrics)"
+S087,Sidansa Kuze Kuse,"Nolwazi, Siphiwe, Zinhle & Melusi",2023,Synthetic Lyric Dataset — FictiSound Dataset (https://fictisound.example.com/zul/s087),research use only,"Woza sidansa ebusuku bonke\nIbhidi iyashaya emoyeni\nIzandla phezulu, izinyawo ziyashaya phansi\nSidansa sonke kuze kuse",entertainment,2,"synthetic (original, not the real lyrics)"
+S088,Umculo Uyasipholisa,DJ Khaya & Thulani ft. Nomvula,2021,Synthetic Lyric Dataset — AfroSynth Repository (https://afrosynth.example.org/zul/s088),research use only,"Asijabule namuhla, asikhathazeki\nUmculo uyasipholisa\nSihlanganisene, sihleka futhi sicula\nUbusuku obunjalo buyindlela yokuphumula",entertainment,3,"synthetic (original, not the real lyrics)"
+S089,Izingoma Ezintsha Ebusuku,Vuyo Vibe ft. DJ Khaya & Thulani,2021,Synthetic Lyric Dataset — SynthLyric Corpus v1 (https://synthlyrics.example.org/zul/s089),research use only,Siyadansa ebusuku obuhle\nAma-DJ aphethe izingoma ezintsha\nAbantu bagcwele injabulo\nUmdlalo awupheli masinyane,entertainment,3,"synthetic (original, not the real lyrics)"
+S090,Amavesi Omgwaqo,Zwelakhe ft. Tebogo,2016,Synthetic Lyric Dataset — MockTune Archive (https://mocktune.example.net/zul/s090),research use only,"Ngiphethe imakrofoni, ngikhuluma ngokuzethemba\nAmavesi ami afunda indaba yomgwaqo\nAbalandeli baphendula ngezandla\nIgama lami lizodlula iminyaka",entertainment,3,"synthetic (original, not the real lyrics)"
+S091,Izinyoni Ehlathini,Amahlathi Aluhlaza Ensemble,Traditional,Synthetic Oral Archive — FictiSound Dataset (https://fictisound.example.com/zul/s091),public domain,EHlathini lakwaNkandla kunemithi emide\nIzinyoni ziyacula ekuseni\nImifula emincane ihamba phakathi kwamagquma\nSiyathanda lo mhlaba oluhlaza,geography,3,"synthetic (original, not the real lyrics)"
+S092,Amasimu Omoba Aluhlaza,Abalimi Bendawo Singers,Traditional,Synthetic Oral Archive — AfroSynth Repository (https://afrosynth.example.org/zul/s092),public domain,EMpangeni kunamasimu omoba aluhlaza\nImigwaqo ixhumanisa amadolobhana angomakhelwane\nIlanga liphuma likhanya phezu kwamathafa\nSihlala sihlonipha umhlaba wethu,geography,3,"synthetic (original, not the real lyrics)"
+S093,Intaba Esemuva Kwedolobha,Izwi Lamathafa Choir,Unknown,Synthetic Lyric Dataset — SynthLyric Corpus v1 (https://synthlyrics.example.org/zul/s093),research use only,ELadysmith kunamathafa abanzi nemifula\nImigwaqo emide idlula phakathi kwamasimu\nIntaba isemuva kwedolobha ibukeka kude\nIndawo enomlando nokuthula,geography,3,"synthetic (original, not the real lyrics)"
+S094,Isibani Sasolwandle,Coastal Groove Collective,Unknown,Synthetic Lyric Dataset — MockTune Archive (https://mocktune.example.net/zul/s094),research use only,EMhlanga kunamabhishi nezindlu zokuhlala\nIsibani sasolwandle sikhanyisela amakhaya\nAmagagasi asondela ogwini ngokunethezeka\nAbantu bachitha isikhathi sabo ngokuphumula,geography,2,"synthetic (original, not the real lyrics)"
+S095,Ukuthula Nomusa Emhlabeni,Amazwi Okudumisa Gospel,Traditional,Synthetic Oral Archive — FictiSound Dataset (https://fictisound.example.com/zul/s095),public domain,"Ukuthula kulo mhlaba wezono
+Aleluya, igazi likaJesu linyenyez' ukuthula
+
+Usindiso kulo mhlaba wezono
+Aleluya, igazi likaJesu linyenyez' usindiso
+
+Ukubonga kulo mhlaba wezono
+Aleluya, igazi likaJesu linyenyez' ukubonga
+
+Induduzo kulo mhlaba wezono
+Aleluya, igazi likaJesu linyenyez' induduzo",health,2,
+S096,Ukuvikela Kungcono Kunokwelapha,Mfanafuthi Cele,Unknown,Synthetic Lyric Dataset — AfroSynth Repository (https://afrosynth.example.org/zul/s096),research use only,"Isifo sihamba masinyane uma singanakwa\nHlamba izandla, uhlale uhlanzekile\nHlola izimpawu, uye emtholampilo\nUkuvikela kungcono kunokwelapha",health,3,"synthetic (original, not the real lyrics)"
+S097,Umzimba Oqinile,Lwandle Mthembu,Unknown,Synthetic Lyric Dataset — SynthLyric Corpus v1 (https://synthlyrics.example.org/zul/s097),research use only,"Amandla avela ekudleni okunempilo\nNgenza umsebenzi wokuzivocavoca njalo\nNgiphuza amanzi, ngilale kahle\nUmzimba oqinile uphilisa umoya",health,2,"synthetic (original, not the real lyrics)"
+S098,Imisindo Ehamba Emoyeni,Abalaleli Bomsakazo Ensemble,Traditional,Synthetic Oral Archive — MockTune Archive (https://mocktune.example.net/zul/s098),public domain,Umsakazo usilethela izindaba nomculo\nImisindo ihamba emoyeni\nNgiyalalela ekuseni ngisadla\nIzwi lomkhulumisi lisihlanganisa,science/technology,3,"synthetic (original, not the real lyrics)"
+S099,Ukubhala Ikhodi Ngomdlandla,Umsindo Wedijithali,Unknown,Synthetic Lyric Dataset — FictiSound Dataset (https://fictisound.example.com/zul/s099),research use only,Ikhompyutha yenza umsebenzi ube lula\nNgibhala amadokhumenti ngokushesha\nNgifunda ukubhala ikhodi ngomdlandla\nIkusasa lethu lisezandleni zethu,science/technology,3,"synthetic (original, not the real lyrics)"
+S100,Sixhumene Ngaphandle Kwezintambo,Isigqi Sedijithali,Unknown,Synthetic Lyric Dataset — AfroSynth Repository (https://afrosynth.example.org/zul/s100),research use only,"I-WiFi isisiza sixhumane ngaphandle kwezintambo\nIphasiwedi iyisivikelo, ayabelwani\nIsignali ikhula uma ngisondela erutha\nSixhumene sonke ngokukhululeka",science/technology,2,"synthetic (original, not the real lyrics)"
