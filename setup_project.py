@@ -1,15 +1,7 @@
-#!/usr/bin/env python3
-"""
-setup_project.py — Workspace, Core Utilities & Dataset Initializer for Isihloko Songs
-Author: Griffin Che Nyanjom (AI Applications Mini Project 2026, Nairobi)
 
-Why I wrote this script:
-When our group pivoted from Swahili news (MasakhaNEWS, which lacks isiZulu) to
-isiZulu news sentences (SIB-200) and finally to isiZulu song lyrics, we needed a
-clean initializer to set up our workspace folders, write our core project docs
-and shared data-processing module (songutils.py), and convert our 100-song mock
-CSV into the 11-column schema expected by train_isihloko.py and app.py.
-"""
+
+
+
 
 from pathlib import Path
 
@@ -21,9 +13,7 @@ TARGET_CSV_PATH = DATA_DIR / "songs_zul.csv"
 
 
 # Files generated during workspace initialization: project overview docs plus
-# songutils.py (shared across training and Gradio inference). Standalone files
-# (requirements.txt, DATA_GUIDE.md, train_isihloko.py, and app.py) are
-# maintained directly in the repository.
+# songutils.py (shared across training and Gradio inference). 
 PROJECT_FILES = {
     "README.md": """---
 title: Isihloko Songs
