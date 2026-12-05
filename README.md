@@ -4,7 +4,7 @@
 **Base Model:** [`Davlan/afro-xlmr-base`](https://huggingface.co/Davlan/afro-xlmr-base)  
 **Training Corpus:** [`Davlan/sib200`](https://huggingface.co/datasets/Davlan/sib200) (`zul_Latn`) + Synthetic isiZulu Song Stanzas  
 
-**Isihloko Song Classifier** (*Isihloko* means **topic** or **theme** in isiZulu) analyzes isiZulu song lyrics—spanning traditional chants (*izibongo* and choral music), maskandi, mbhaqanga, gospel, and contemporary Afro-pop—and classifies them into seven interpretable thematic categories:
+**Isihloko Song Classifier** (*Isihloko* - **topic** or **theme** in isiZulu) analyzes isiZulu song lyrics—spanning traditional chants (*izibongo* and choral music), maskandi, mbhaqanga, gospel, and contemporary Afro-pop—and classifies them into seven interpretable thematic categories:
 
 `science/technology` · `travel` · `politics` · `sports` · `health` · `entertainment` · `geography`
 
@@ -52,7 +52,7 @@ Train the TF-IDF baseline and fine-tune `Davlan/afro-xlmr-base` (saving the best
 ```bash
 python train_isihloko.py
 ```
-*(Alternatively, open `Isihloko_Songs_Notebook_Simplified.ipynb` in Jupyter or VS Code and run all cells.)*
+*(Alternatively, open `Isihloko_Songs_Notebook.ipynb` in Jupyter or VS Code and run all cells.)*
 
 ### Step 3: Launch the Local Web Interface
 Start the local Gradio server:
