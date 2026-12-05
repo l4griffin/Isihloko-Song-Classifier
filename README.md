@@ -100,4 +100,4 @@ Isihloko-Song-Classifier/
 └── artifacts/                                  # Saved model weights, metrics JSON & test predictions
 ```
 
-> **Data & Privacy Note:** Keep any private or copyrighted lyric CSV files strictly in your local `data/` directory and excluded from version control (`.gitignore`).
+> **Data & Privacy Note:** Keep any private or copyrighted lyric CSV files strictly in your local `data/` directory.
